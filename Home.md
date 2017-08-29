@@ -1,5 +1,5 @@
 Welcome to the python_projects wiki!
-## content lists
+## Content Lists
 
 第一部分：序幕 (The Beginning)
 
